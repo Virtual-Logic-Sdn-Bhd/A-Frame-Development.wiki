@@ -14,6 +14,13 @@ Create an `.html` file and include A-Frame JS Build in the `<head>` tag:
     </head>
 </html>
 ```
+
+## Develop Online
+
+Go to [Glitch](https://glitch.com/~aframe) and start remix the given code by clicking the
+**Remix your own** button
+![Glitch Remix Your Own Button](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/d8371b14c188d0a175788b9dfa503f8aeb1b3245/assets/Home-Glitch.JPG)
+
 <br/>
 Other than the main A-Frame JS Build, there are also other JS Build that extend the usability of A-Frame. E.g.
 
@@ -26,10 +33,3 @@ Other than the main A-Frame JS Build, there are also other JS Build that extend 
 - [aframe-physics-system JS](https://github.com/n5ro/aframe-physics-system)
     - Extension for configuring physics properties 
     - Allow A-Frame entity to affect by collisions, forces, gravity, etc.
-
-## Develop Online
-
-Go to [Glitch](https://glitch.com/~aframe) and start remix the given code by clicking the
-**Remix your own** button
-![Glitch Remix Your Own Button](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/d8371b14c188d0a175788b9dfa503f8aeb1b3245/assets/Home-Glitch.JPG)
-
