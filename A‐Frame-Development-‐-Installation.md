@@ -1,4 +1,4 @@
-Welcome to the A-Frame-Development wiki!
+Welcome to the A-Frame-Development wiki!<br/>
 This wiki is a step-by-step A-Frame development process in a website
 
 # A-Frame Installation
