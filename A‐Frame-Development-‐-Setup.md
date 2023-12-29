@@ -72,4 +72,9 @@ To defined a custom camera, use the `camera` attribute and add it in the `<a-ent
 ```
 
 > [!NOTE]
-> asdasd
+> Any tag / element as children of the camera entity will follow the user perspectives, allowing addition of cursor, specific UI to be declared.
+> ```
+> <a-entity camera>
+>   <!-- Any element that require to follow the user perspectives -->
+> </a-entity>
+>```
