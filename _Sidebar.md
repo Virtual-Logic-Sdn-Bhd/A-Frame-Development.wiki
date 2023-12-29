@@ -1,3 +1,0 @@
-- [A-Frame Installation](#a-frame-installation)
-  - [Develop Locally](#develop-locally)
-  - [Develop Online](#develop-online)
