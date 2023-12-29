@@ -34,5 +34,5 @@ Other than the main A-Frame JS Build, there are also other JS Build that extend 
 
 Go to [Glitch](https://glitch.com/~aframe) and start remix the given code by clicking the
 **Remix your own** button
-![Glitch Remix Your Own Button](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/d8371b14c188d0a175788b9dfa503f8aeb1b3245/assets/Home-Glitch.JPG
+![Glitch Remix Your Own Button](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/d8371b14c188d0a175788b9dfa503f8aeb1b3245/assets/Home-Glitch.JPG)
 
