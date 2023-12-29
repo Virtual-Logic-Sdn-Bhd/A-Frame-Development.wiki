@@ -5,7 +5,6 @@ There are several ways to start an A-Frame development
 2. Develop from template in [Glitch](https://glitch.com/~aframe).
 
 ## Develop Locally
-
 Create an `.html` file and include A-Frame JS Build in the `<head>` tag:
 ```
 <html>
@@ -16,7 +15,6 @@ Create an `.html` file and include A-Frame JS Build in the `<head>` tag:
 ```
 
 ## Develop Online
-
 Go to [Glitch](https://glitch.com/~aframe) and start remix the given code by clicking the
 **Remix your own** button
 ![Glitch Remix Your Own Button](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/d8371b14c188d0a175788b9dfa503f8aeb1b3245/assets/Home-Glitch.JPG)
