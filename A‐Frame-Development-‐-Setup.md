@@ -1,7 +1,7 @@
 # A-Frame Setup
 This wiki is a guide on how to setup the basic element of A-Frame in a website.
 
-## Base Element Setup
+# Base Element Setup
 
 To create a base environment for A-Frame, use `<a-scene>` inside the `<body>` tag.
 ```
@@ -31,7 +31,7 @@ Alternatively, use `<iframe>` tag to include another page that contain the A-Fra
 ```
 This way the development of A-Frame can be done separately from the main page that contain other content.
 
-## Entity Setup
+# Entity Setup
 
 Any object inside the `<a-scene>` tag are considered as A-Frame entities or known as `<a-entity>`. Every entity is **an object that can insert different kind of attributes to allow the object to behave accordingly**. E.g.
 ```
@@ -45,7 +45,7 @@ Other than the basic `<a-entity>`, there are also various primitives tag, these 
 
 The full list of primitives can be viewed in [the official documentation](https://github.com/aframevr/aframe/tree/master/docs/primitives)
 
-### Camera Setup
+# Camera Setup
 [Camera](https://aframe.io/docs/1.5.0/components/camera.html) is the basic element in A-Frame for user to **view the scene** and when controls component is added, **allow rotation and positioning** of the camera.
 
  By default, a camera with default value will be defined inside the A-Frame if it was not specified.
@@ -78,3 +78,11 @@ To defined a custom camera, use the `camera` attribute and add it in the `<a-ent
 >   <!-- Any element that require to follow the user perspectives -->
 > </a-entity>
 >```
+
+# Control Movement Setup
+If there is no configuration on the movement control, the default movement that can be done is via WASD or arrow keyboard keys on desktop. However, HMD and touchscreen devices user can only perform 3DoF movement.
+
+To allow movement for HMD and touchscreen devices, a `movement-control` attribute is required in one of the `<a-entity>`.
+> [!NOTE]
+> The `<a-entity>` with `movement-control` attribute will allow the entity to be controlled by user, therefore it should serve as a player entity just like player gameObject in Unity.
+
