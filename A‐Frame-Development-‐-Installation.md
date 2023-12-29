@@ -21,7 +21,7 @@ Go to [Glitch](https://glitch.com/~aframe) and start remix the given code by cli
 **Remix your own** button
 ![Glitch Remix Your Own Button](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/d8371b14c188d0a175788b9dfa503f8aeb1b3245/assets/Home-Glitch.JPG)
 
-<br/>
+## Other Installation
 Other than the main A-Frame JS Build, there are also other JS Build that extend the usability of A-Frame. E.g.
 
 - [control-movement JS](https://github.com/c-frame/aframe-extras/blob/master/src/controls)
