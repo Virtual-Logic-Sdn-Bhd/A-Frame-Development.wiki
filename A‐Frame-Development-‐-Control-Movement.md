@@ -1,0 +1,41 @@
+# Controlling Movement Setup
+If there is no configuration on the movement control, the default movement that can be done is via WASD or arrow keyboard keys on desktop. However, HMD and touchscreen devices user can only perform 3DoF movement.
+
+To allow movement for HMD and touchscreen devices, a `movement-controls` attribute is required in one of the `<a-entity>`.
+
+> [!NOTE]
+> The `<a-entity>` with `movement-controls` attribute will allow the entity to be controlled by user, therefore it should serve as a player entity just like player gameObject in Unity.
+
+There are various settings in the `movement-controls` attribute, which can be found in the A-Frame [controls](https://github.com/c-frame/aframe-extras/blob/master/src/controls/README.md) documentation. 
+
+For example, to allow user control movement using keyboard, touch screen and gamepad, we could specify `keyboard, touch, gamepad` in the `movement-control` attribute.
+```
+<a-entity id="rig" movement-control="controls: keyboard, touch, gamepad"></a-entity>
+```
+> [!TIP]
+> Since user perspective and control are parts of user entity, the camera could included inside the control movement element as a child element, allowing the entity to act as "player" entity
+> ```
+> <a-entity id="rig" movement-control="controls: keyboard, touch, gamepad">
+>       <a-entity camera></a-entity>
+> </a-entity>
+> ```
+
+## Keyboard, Touch, Gamepad and Trackpad Control
+By default, `keyboard, touch, gamepad` controls are automatically included when the `movement-controls` attribute is added.
+
+These are the functionality of each control:
+- `keyboard` : WASD and arrow keyboard keys control
+- `touch` : Touch screen to move forward
+- `gamepad` : Gamepad-based rotation and movement
+- `trackpad` : Trackpad-based movement
+
+
+## Checkpoint and Nipple Control
+`checkpoint` control is an in-built control that was not included by default with `movement-controls`.
+
+In A-Frame version 1.5.0, `nipple` control was an external control which utilise the [nipplejs](https://github.com/yoannmoinet/nipplejs) library.
+
+These are the functionality of each control:
+- `checkpoint` : Move to checkpoint (Something similar to Google Maps Street View)
+- `nipple` : Virtual Joystick for rotation and movement on touch devices.
+
