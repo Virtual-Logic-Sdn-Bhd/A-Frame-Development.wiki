@@ -1,10 +1,11 @@
+
 # Interaction Setup
 
 Interaction in A-Frame allow users to interact with A-Frame entity, there are 2 component required to allow interaction:
 - Event Listener Entity
 - Event Starter Entity
 
-## Event Listening Entity
+# Event Listening Entity
 
 Event Listening Entity are entity that has an Event Listener to trigger a specific event.
 
@@ -15,10 +16,10 @@ There are several ways to make an Event Listener in an A-Frame entity:
 
 > [!NOTE]
 > Using **JavaScript / jQuery** and **Event Set Component** can only handle simple interactions, 
-> if a more complex interactions is required use **[`registerComponent`](#a-frame-registercomponent)**
+> if a more complex interactions is required use **[`registerComponent`](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/_new#a-frame-registercomponent)**
 
 
-### JavaScript / jQuery Event Listener
+## JavaScript / jQuery Event Listener
 
 Using the default `addEventListener` to an A-Frame entity.
 
@@ -46,7 +47,7 @@ $('#my-box').on('click', () => {
 ```
 Other type of event can be referred [here](https://www.w3schools.com/jsref/dom_obj_event.asp)
 
-### Event Set Component
+## Event Set Component
 
 [Event Set Component](https://github.com/supermedium/superframe/tree/master/components/event-set) is an A-Frame component used to register an event listener to an object that allow changing its properties.
 
@@ -75,8 +76,7 @@ Other Attribute for `event-set` component:
 | `_delay` | The time delay to start the event in milliseconds(ms) |
 
 
-
-### A-Frame `registerComponent`
+## A-Frame `registerComponent`
 
 `registerComponent` is used to register a custom component in A-Frame.
 
@@ -139,11 +139,84 @@ Therefore, when the `a-box` is hovered, its colour will change from blue to red 
 
 For more details on writing a component refer to [Register a Component](https://aframe.io/docs/1.5.0/core/component.html#register-a-component) and [Writing a Component](https://aframe.io/docs/1.5.0/introduction/writing-a-component.html) documentation.
 
-## Event Starter Entity
+# Event Starter Entity
 
 Event Starter Entity is the entity that start an event by interacting with event listener entity. These include:
 - pointing devices on desktop
 - HMD Controller
 - Touch Screen on mobile devices
+
 The configuration for the event starter entity for each devices are different.
+
+## Desktop 
+There are two ways to set an event starter entity in desktop mode:
+- Using a cursor entity
+- Using `rayOrigin` in `cursor` component
+
+### Cursor Entity
+Define a `cursor` entity inside the camera (since it require to follow the camera):
+```
+<!-- Entity Tag -->
+<a-entity camera>
+    <a-entity cursor></a-entity>
+</a-entity>
+
+<!-- Primitive Tag -->
+<a-camera>
+    <a-cursor></a-cursor>
+</a-camera>
+```
+
+> [!TIP]
+> For better user experience, set the `pointerLockEnabled` as `true` in the `look-controls` component, this allow the user to move the view using mouse movement when the scene is focused.
+> ```
+> <a-entity look-controls="pointerLockEnabled: true;"></a-entity>
+> ```
+
+### RayOrigin as Cursor
+Define the `rayOrigin` property as `mouse` in the `cursor` component:
+```
+<a-entity camera>
+    <a-entity cursor="rayOrigin: mouse;"></a-entity>
+</a-entity>
+```
+This would allow both the `cursor` entity and the cursor on desktop to work as an event starting entity.
+
+## Head Mounted Devices 
+There are two ways to set an event starter entity in HMD mode:
+- Using a cursor entity
+- Using `laser-controls` component
+
+### Cursor Entity
+Same as using [cursor entity at desktop mode](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction/_edit#cursor-entity), just instead of left click, it uses HMD controller trigger button.
+
+### `laser-controls` Component
+[`laser-controls`] component provides tracked controls with a laser or ray cursor to allow interactions using HMD controllers.
+
+To define a `laser-controls` entity, place the entity with `laser-controls` component inside the [player entity](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Control-Movement#controlling-movement-setup) (since the laser control follow the camera):
+```
+<a-entity id="rig" movement-control="controls: keyboard, touch, gamepad">
+      <a-entity camera></a-entity>
+      <a-entity laser-controls="hand: left"></a-entity>
+</a-entity>
+```
+Then define a raycaster into the entity with `laser-controls` component with `showLine` property as `true`
+```
+<a-entity id="rig" movement-control="controls: keyboard, touch, gamepad">
+      <a-entity camera></a-entity>
+      <a-entity laser-controls="hand: left" raycaster></a-entity>
+</a-entity>
+```
+
+The `laser-controls` are built on top of some of the `controls` component:
+- [`vive-controls`](https://aframe.io/docs/1.5.0/components/vive-controls.html)
+- [`oculus-touch-controls`](https://aframe.io/docs/1.5.0/components/oculus-touch-controls.html)
+- [`windows-motion-controls`](https://aframe.io/docs/1.5.0/components/windows-motion-controls.html)
+
+There are several properties in the `laser-controls` component:
+| Property | Description |
+| --- | --- |
+| `hand` | Controlled by **left** or **right** controller |
+| `model` | Model for the `laser-controls` entity |
+| `defaultModelColor` | Color for the default controller model |
 
