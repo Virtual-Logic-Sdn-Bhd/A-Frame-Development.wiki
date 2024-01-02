@@ -15,7 +15,7 @@ There are several ways to make an Event Listener in an A-Frame entity:
 
 > [!NOTE]
 > Using **JavaScript / jQuery** and **Event Set Component** can only handle simple interactions, 
-> if a more complex interactions is required use **[`registerComponent`](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/_new#a-frame-registercomponent)**
+> if a more complex interactions is required use **[`registerComponent`](#a-frame-registercomponent)**
 
 
 ### JavaScript / jQuery Event Listener
