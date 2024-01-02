@@ -38,4 +38,3 @@ In A-Frame version 1.5.0, `nipple` control was an external control which utilise
 These are the functionality of each control:
 - `checkpoint` : Move to checkpoint (Something similar to Google Maps Street View)
 - `nipple` : Virtual Joystick for rotation and movement on touch devices.
-
