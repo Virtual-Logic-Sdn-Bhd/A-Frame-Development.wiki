@@ -1,3 +1,7 @@
+Welcome to the A-Frame-Development wiki!<br/>
+This wiki is a step-by-step A-Frame development process in a website
+
+# Table of Content
 - [A-Frame Development - Installation](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Installation#a-frame-installation)
   - [Develop Locally](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Installation#develop-locally)
   - [Develop Online](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Installation#develop-online)
@@ -28,3 +32,5 @@
     - [Head Mounted Devices](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction#head-mounted-devices)
       - [Cursor Entity](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction#cursor-entity-1)
       - [laser-controls Component](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction#laser-controls-component)
+    - [Mobile Devices](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction#mobile-devices)
+      - [Gaze-Based Interaction](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction#gaze-based-interaction)
