@@ -166,12 +166,7 @@ Define a `cursor` entity inside the camera (since it require to follow the camer
     <a-cursor></a-cursor>
 </a-camera>
 ```
-
-> [!TIP]
-> For better user experience, set the `pointerLockEnabled` as `true` in the `look-controls` component, this allow the user to move the view using mouse movement when the scene is focused.
-> ```
-> <a-entity look-controls="pointerLockEnabled: true;"></a-entity>
-> ```
+When user uses left click (or a defined keys), any event listener that has 'click' event will initiate an event.
 
 ### RayOrigin as Cursor
 Define the `rayOrigin` property as `mouse` in the `cursor` component:
@@ -181,6 +176,13 @@ Define the `rayOrigin` property as `mouse` in the `cursor` component:
 </a-entity>
 ```
 This would allow both the `cursor` entity and the cursor on desktop to work as an event starting entity.
+
+> [!TIP]
+> For better user experience, set the `pointerLockEnabled` as `true` in the `look-controls` component.
+> ```
+> <a-entity look-controls="pointerLockEnabled: true;"></a-entity>
+> ```
+> This allow user to move the view using mouse movement instead of click and drag the mouse, it's like playing FPS game.
 
 ## Head Mounted Devices 
 There are two ways to set an event starter entity in HMD mode:
