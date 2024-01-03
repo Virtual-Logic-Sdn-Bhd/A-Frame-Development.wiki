@@ -1,7 +1,7 @@
 # A-Frame Setup
 This wiki is a guide on how to setup the basic element of A-Frame in a website.
 
-# Base Element Setup
+# Base Element
 
 To create a base environment for A-Frame, use `<a-scene>` inside the `<body>` tag.
 ```
@@ -28,7 +28,7 @@ Alternatively, use `<iframe>` tag to include another page that contain the A-Fra
 ```
 This way the development of A-Frame can be done separately from the main page that contain other content.
 
-# Entity Setup
+# Entity
 
 Any object inside the `<a-scene>` tag are considered as A-Frame entities or known as `<a-entity>`. Every entity is **an object that can insert different kind of attributes to allow the object to behave accordingly**. E.g.
 ```
