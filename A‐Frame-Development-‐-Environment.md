@@ -93,7 +93,7 @@ By default, A-Frame will include a default lighting, an ambient light and a dire
 or manually disable the lighting:
 ```
 <a-scene light="defaultLightsEnabled: false">
-  <!-- ... -->
+  <!-- … -->
 </a-scene>
 ```
 
@@ -107,7 +107,7 @@ To specify a light source, use the [`light`](https://aframe.io/docs/1.5.0/compon
 
 Any entity with `material` component without property `shader: flat` will be illuminated by light source.
 
-### Properties of `light` Componenet
+### Properties of `light` Component
 | Property | Description |
 | --- | --- |
 | `type` | The type of light |
@@ -120,7 +120,7 @@ By default, the light will have `type: directional`, `color: #FFF` and `intensit
 As of A-Frame 1.5.0, there are 6 type of light
 | Type | Description |
 | --- | --- | 
-| `ambient` | Light that globally affect all entites | 
+| `ambient` | Light that globally affect all entities | 
 | `directional` | Light that illuminate a certain direction | 
 | `hemisphere` | Light that act like `ambient` light, but with two different colors.  | 
 | `point` | Light that are omni-directional and affect materials based on their position and distance |
