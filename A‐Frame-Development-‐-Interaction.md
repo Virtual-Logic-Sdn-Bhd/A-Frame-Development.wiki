@@ -222,3 +222,58 @@ There are several properties in the `laser-controls` component:
 | `model` | Model for the `laser-controls` entity |
 | `defaultModelColor` | Color for the default controller model |
 
+
+
+## Mobile Devices
+Mobile devices uses screen touching as interaction by default, and other interaction method might not be effective in mobile view due to its limited screen size and A-Frame high performance demand.
+
+One possible solution is to implement interaction in mobile devices is to use gaze-based interaction.
+
+### Gaze-Based Interaction
+
+Gaze-Based Interaction require a special cursor known as **Fuse-Based Cursor** or **Gaze-Based Cursor** which is a cursor that will initiate event when user stare at certain entity for a set amount of time.
+
+> [!NOTE]
+> Gaze-Based Interaction can also be applied on desktop and HMD mode. 
+
+To implement a Fuse-Based Cursor, use the `fuse` and `fuseTimeout` property in `cursor` component:
+| Property | Description |
+| --- | --- |
+| `fuse` | Fuse-Based Cursor or Normal Cursor |
+| `fuseTimeout` | Time in milliseconds(ms) to trigger a fuse-based click |
+```
+<a-camera>
+    <a-entity cursor="fuse: true; fuseTimeout: 1500;"></a-entity>
+    <!-- A fuse-based click will trigger after user stare at an event listening entity for 1.5 seconds -->
+</a-camera>
+```
+
+Then have a event listening entity with `click` or `fusing` event listener.
+```
+AFRAME.registerComponent('change-color-on-hover',{
+    schema: {
+        color: {default: '#FFF'},
+        size: {type: 'int', default: 1}
+    }
+
+    init: function() {
+        var data = this.data; // Get the data in the component, if any
+        var el = this.el; // element tag
+        var defaultColor = el.getAttribute('material').color; // Get the current entity's color
+
+        el.addEventListener('fusing', function() {
+            if (data.color) {
+                el.setAttribute('color', data.color) // Change entity to the color written in the component, if available
+            }
+        })
+
+        el.addEventListener('mouseleave', function() {
+            el.setAttribute('color', defaultColor) // Change entity back to default color
+        })
+    }
+
+})
+```
+> [!NOTE]
+> After `fuseTimeout` countdown ended, a `click` event will be fired. Therefore a delayed event can be triggerred when `click` event is used instead of `fusing` event.
+
