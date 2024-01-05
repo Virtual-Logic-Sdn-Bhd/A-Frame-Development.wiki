@@ -58,6 +58,6 @@ For flat / plain 3D only, A-Frame supports all modern browsers, specifically bro
 > These are only recommended specifications, it may vary through time and different devices.
 
 # Other possible causes
-If hardware was not the issue, the lack in performance might be due to excess JavaScript loading or calculation, which increase the work load of the browser. Try reduce the JavaScript code's runtime or load the JavaScript in an efficient way.
+If hardware was not the issue, the lack in performance might be due to **excess JavaScript loading or calculation**, which increase the work load of the browser. Try reduce the JavaScript code's runtime or load the JavaScript in an efficient way.
 
-It could also be caused by browser settings or browser version. Try re-configure the browser setting or update browser version.
+It could also be caused by **browser settings or browser version**. Try re-configure the browser setting or update browser version.
