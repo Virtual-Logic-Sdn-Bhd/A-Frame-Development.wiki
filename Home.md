@@ -44,3 +44,9 @@ This wiki is a step-by-step A-Frame development process in a website
     - [Properties of light Componenet](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Environment#properties-of-light-componenet)
     - [Type of Light](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Environment#type-of-light)
     - [Casting Shadow](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Environment#casting-shadow)
+
+- [A-Frame Development - Physics](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics)
+  - [A-Frame Physics System](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics#a-frame-physics-system)
+  - [Using Navigation Mesh](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics#using-navigation-mesh)
+    - [Player Entity](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics#player-entity)
+    - [Navmesh](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics#navmesh)
