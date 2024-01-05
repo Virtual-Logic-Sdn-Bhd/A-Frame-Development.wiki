@@ -9,7 +9,7 @@ Create an `.html` file and include A-Frame JS Build in the `<head>` tag:
 ```
 <html>
     <head>
-        <script src="https://aframe.io/releases/1.5.0/aframe.min.js"><script>
+        <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
     </head>
 </html>
 ```
