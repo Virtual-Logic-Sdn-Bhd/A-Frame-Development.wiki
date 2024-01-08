@@ -50,3 +50,9 @@ This wiki is a step-by-step A-Frame development process in a website
   - [Using Navigation Mesh](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics#using-navigation-mesh)
     - [Player Entity](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics#player-entity)
     - [Navmesh](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics#navmesh)
+
+- [A-Frame Issue - Low Performance](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Issue-%E2%80%90-Low-Performance)
+- [A-Frame Issue - Model Not Loaded](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Issue-%E2%80%90-Model-Not-Loaded)
+- [A-Frame Issue - Unable to Load or Stuck at Loading](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Issue-%E2%80%90-Unable-to-Load-or-Stuck-at-Loading)
+
+- [A-Frame Specification](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-%E2%80%90-Specification)
