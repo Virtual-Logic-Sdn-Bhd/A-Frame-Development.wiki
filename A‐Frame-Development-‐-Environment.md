@@ -47,7 +47,7 @@ Using 3D Model as background allow the scene to be more interesting, as if the u
 > 1. The format suggested for the 3D Model are **.glb / .gltf 2.0**.
 > 2. If the 3D model is too large or too small, try adjusting the `scale` attribute in the entity tag.
 > 3. Using a 3D model will cause performance overhead on browsers and CPU, try to scale down the model or use a low polygon model.
-> 4. To add collision to the model, add a [navigation mesh]() for the model.
+> 4. To add collision to the model, add a [navigation mesh](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics#using-navigation-mesh) for the model.
 
 ### A-Frame Environment Component
 > [!NOTE]
