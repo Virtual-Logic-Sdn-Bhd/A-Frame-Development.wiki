@@ -55,6 +55,15 @@ This wiki is a step-by-step A-Frame development process in a website
     - [Using `registerShader` handler](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Material#using-registershader-handler)
     - [Using GLSL](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Material#using-glsl)
 
+- [A-Frame Developement - Asset and Mixins](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Asset-and-Mixins)
+  - [Asset](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Asset-and-Mixins#asset)
+  - [Asset Management System](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Asset-and-Mixins#asset-management-system)
+    - [Defining Asset](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Asset-and-Mixins#defining-asset)
+    - [Asset Management System's Event](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Asset-and-Mixins#asset-management-systems-event)
+      - [Setting Timeout](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Asset-and-Mixins#setting-timeout)
+      - [Events for Each Asset](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Asset-and-Mixins#events-for-each-asset)
+  - [Mixins](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Asset-and-Mixins#mixins)
+
 
 - [A-Frame Development - Physics](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics)
   - [A-Frame Physics System](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics#a-frame-physics-system)
