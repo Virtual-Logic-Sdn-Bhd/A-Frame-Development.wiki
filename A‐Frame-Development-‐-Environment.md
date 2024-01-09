@@ -1,7 +1,4 @@
-# Environment
-This wiki is the guide for setting up the environment of A-Frame, allowing the A-Frame to be more interesting.
-
-## Environment Setup
+# Environment Setup
 Rather than a simple plain nothing, its best to make the environment more interesting or suitable to the topic of the A-Frame.
 
 There are several ways to configure the environment:
@@ -9,7 +6,7 @@ There are several ways to configure the environment:
 - 3D Model
 - A-Frame Environment Component
 
-### `a-sky` primitive
+## `a-sky` primitive
 [`a-sky`](https://aframe.io/docs/1.5.0/primitives/a-sky.html) is a primitive tag in A-Frame that consists of a large sphere with a color or texture mapped inside.
 
 There are different ways to use `a-sky`:
@@ -34,7 +31,7 @@ Using plain color to wrap the sphere, thus the environment can be coated in a si
 > [!NOTE]
 > It is possible to use a gradient color as `a-sky` by using `AFRAME.registerShader` to create a custom shader. See [this forum](https://stackoverflow.com/questions/40454143/gradient-sky-in-a-frame) for guide.
 
-### 3D Model
+## 3D Model
 Using 3D Model as background allow the scene to be more interesting, as if the user is in a virtual spaces, and combining with `a-sky`, the scene can act like a game world.
 ```
 <a-scene>
@@ -49,7 +46,7 @@ Using 3D Model as background allow the scene to be more interesting, as if the u
 > 3. Using a 3D model will cause performance overhead on browsers and CPU, try to scale down the model or use a low polygon model.
 > 4. To add collision to the model, add a [navigation mesh](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics#using-navigation-mesh) for the model.
 
-### A-Frame Environment Component
+## A-Frame Environment Component
 > [!NOTE]
 > This component will only work for A-Frame 1.3.0 or later.
 
@@ -82,7 +79,7 @@ The component also allow custom environment by adjusting the properties of the `
 > - The only property in the `environment` component that will affect the performance is `dressingAmount`, therefore its best to keep it as low as possible.
 > - For detail in performance issue, refer [here](https://github.com/supermedium/aframe-environment-component?tab=readme-ov-file#performance).
 
-## Lighting
+# Lighting
 Lighting in A-Frame allow entities to be illuminated by a light source, allowing the scene to have realism environment.
 
 By default, A-Frame will include a default lighting, an ambient light and a directional light. The default lighting will be removed if another light source is included in the scene.
@@ -107,7 +104,7 @@ To specify a light source, use the [`light`](https://aframe.io/docs/1.5.0/compon
 
 Any entity with `material` component without property `shader: flat` will be illuminated by light source.
 
-### Properties of `light` Component
+## Properties of `light` Component
 | Property | Description |
 | --- | --- |
 | `type` | The type of light |
@@ -116,7 +113,7 @@ Any entity with `material` component without property `shader: flat` will be ill
 
 By default, the light will have `type: directional`, `color: #FFF` and `intensity: 1.0`.
 
-### Type of Light
+## Type of Light
 As of A-Frame 1.5.0, there are 6 type of light
 | Type | Description |
 | --- | --- | 
@@ -129,8 +126,8 @@ As of A-Frame 1.5.0, there are 6 type of light
 
 For more information and properties on how to customize the light, refer [here](https://aframe.io/docs/1.5.0/components/light.html#light-types).
 
-### Casting Shadow
-A-Frame supports realtime shadow rendering, which allow entities to cast shadow, adding realism and depth to the scene.
+## Casting Shadow
+A-Frame supports real-time shadow rendering, which allow entities to cast shadow, adding realism and depth to the scene.
 
 To allow a light source to cast shadow on entites, there are certain condition need to be met:
 1. **Create at least one light source** with `castShadow: true` in the `light` component.
