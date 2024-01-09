@@ -2,6 +2,8 @@ Welcome to the A-Frame-Development wiki!<br/>
 This wiki is a step-by-step A-Frame development process in a website
 
 # Table of Content
+- [Home](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki)
+
 - [A-Frame Development - Installation](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Installation#a-frame-installation)
   - [Develop Locally](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Installation#develop-locally)
   - [Develop Online](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Installation#develop-online)
@@ -44,6 +46,10 @@ This wiki is a step-by-step A-Frame development process in a website
     - [Properties of light Componenet](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Environment#properties-of-light-componenet)
     - [Type of Light](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Environment#type-of-light)
     - [Casting Shadow](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Environment#casting-shadow)
+
+- [A-Frame Development - Material](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Material)
+  - [Material Component](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Material#material-component)
+
 
 - [A-Frame Development - Physics](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics)
   - [A-Frame Physics System](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Physics#a-frame-physics-system)
