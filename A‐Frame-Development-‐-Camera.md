@@ -1,4 +1,4 @@
-# Camera Setup
+# Camera
 [Camera](https://aframe.io/docs/1.5.0/components/camera.html) is the basic element in A-Frame for user to **view the scene** and when controls component is added, **allow rotation and positioning** of the camera.
 
  By default, a camera with default value will be defined inside the A-Frame if it was not specified.
