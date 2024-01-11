@@ -2,7 +2,7 @@ Welcome to the A-Frame-Development wiki!<br/>
 This wiki is a step-by-step A-Frame development process in a website
 
 # Table of Content
-- [Table of COntent](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki)
+- [Table of Content](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki)
 
 - [A-Frame Development - Installation](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Installation#a-frame-installation)
   - [Develop Locally](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Installation#develop-locally)
