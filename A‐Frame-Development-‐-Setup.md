@@ -49,6 +49,8 @@ Any object inside the `<a-scene>` tag are considered as A-Frame entity or known 
 ```
 This `<a-entity>` would act as a camera and have default vector 3D position of (0, 1.6, 0).
 
-Other than the basic `<a-entity>`, there are also various primitives tag, these tag are **predefined tag** that act according to its name. The primitives will be introduced in later chapters.
+Other than the basic `<a-entity>`, there are also various primitives tag, these tag are **predefined tag** that act according to its name. 
+
+The primitives will be introduced in other development chapters.
 
 The full list of primitives can be viewed in [the official documentation](https://github.com/aframevr/aframe/tree/master/docs/primitives)
