@@ -5,25 +5,29 @@
  ```
  <a-entity camera="active: true" look-controls wasd-controls position="0 1.6 0" data-aframe-default-camera></a-entity>
  ```
-This camera has the following usage:
-1. `looks-controls`
+
+This camera has the following component:
+1. [`looks-controls`](https://aframe.io/docs/1.5.0/components/look-controls.html)
     - Desktop : Rotation using mouse movement
     - HMD : Rotation using HMD rotation
     - Touchscreen : Rotation using touch-drag or gyroscope tracking
-2. `wasd-controls`
+2. [`wasd-controls`](https://aframe.io/docs/1.5.0/components/wasd-controls.html)
     - Desktop : Movement using WASD / arrow keyboard keys
     - HMD : No default control
     - Touchscreen : No default control
 
 ## Look Controls
 `look-controls` component enable the camera to perform certain functionality:
-| Property | Description |
-| --- | --- |
-| `enabled` | Enable or Disable `look-controls` |
-| `reverseMouseDrag` <br/> `reverseTouchDrag`| Normal or Reversed drag view |
-| `mouseEnabled` <br/> `touchEnabled` | Enable or Disable mouse / touch control to move the camera |
-| `pointerLockEnabled` | Hide the cursor when focusing on the scene |
-| `magicWindowTrackingEnabled` | Enable or Disable gyroscope camera tracking on mobile devices  |
+| Property | Description | Parameters | 
+| --- | --- | --- |
+| `enabled` | Enable or Disable `look-controls` | `true` or `false` |
+| `reverseMouseDrag` <br/> `reverseTouchDrag`| Normal or Reversed drag view | `true` or `false` |
+| `mouseEnabled` <br/> `touchEnabled` | Enable or Disable mouse / touch control to move the camera | `true` or `false` |
+| `pointerLockEnabled` | Hide the cursor when focusing on the scene | `true` or `false`| 
+| `magicWindowTrackingEnabled` | Enable or Disable gyroscope camera tracking on mobile devices | `true` or `false` |
+
+
+
 
 ## WASD Controls
 `wasd-controls` component enable the camera to perform certain functionality:
