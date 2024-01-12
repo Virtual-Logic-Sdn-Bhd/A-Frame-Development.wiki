@@ -1,19 +1,19 @@
-# Controlling Movement Setup
-If there is no configuration on the movement control, the default movement that can be done is via WASD or arrow keyboard keys on desktop. However, HMD and touchscreen devices user can only perform 3DoF movement.
+# Controlling Movement Component
+If there is no configuration on the movement control, the default movement that can be done is via WASD or arrow keyboard keys on desktop. However, HMD and touchscreen devices user can only perform [3DOF](https://en.wikipedia.org/wiki/Six_degrees_of_freedom) movement.
 
-To allow movement for HMD and touchscreen devices, a `movement-controls` attribute is required in one of the `<a-entity>`.
+To allow movement for HMD and touchscreen devices, a `movement-controls` component is required in one of the `<a-entity>` tag.
 
 > [!NOTE]
-> The `<a-entity>` with `movement-controls` attribute will allow the entity to be controlled by user, therefore it should serve as a player entity just like player gameObject in Unity.
+> The `<a-entity>` with `movement-controls` component will allow the entity to be controlled by user, therefore it should serve as a player entity just like player gameObject in Unity.
 
-There are various settings in the `movement-controls` attribute, which can be found in the A-Frame [controls](https://github.com/c-frame/aframe-extras/blob/master/src/controls/README.md) documentation. 
+There are various settings in the `movement-controls` component, which can be found in the A-Frame [controls](https://github.com/c-frame/aframe-extras/blob/master/src/controls/README.md) documentation. 
 
 For example, to allow user control movement using keyboard, touch screen and gamepad, we could specify `keyboard, touch, gamepad` in the `movement-control` attribute.
 ```
 <a-entity id="rig" movement-control="controls: keyboard, touch, gamepad"></a-entity>
 ```
 > [!TIP]
-> Since user perspective and control are parts of user entity, the camera could included inside the control movement element as a child element, allowing the entity to act as "player" entity
+> Since user perspective and control are parts of user entity, the camera should included inside the control movement element as a child element, allowing the entity to act as "player" entity. Separating them will cause the camera and the "player" entity act differently.
 > ```
 > <a-entity id="rig" movement-control="controls: keyboard, touch, gamepad">
 >       <a-entity camera></a-entity>
