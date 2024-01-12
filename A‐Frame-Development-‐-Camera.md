@@ -39,7 +39,7 @@ This camera has the following component:
 | `wsInverted`   | Whether the axis that the W and S keys act upon are inverted. | `true` or `false` |
 
 ## Custom Camera
-To defined a custom camera, use the `camera` attribute and add it in the `<a-entity>` or use the primitives tag [`<a-camera>`](https://aframe.io/docs/1.5.0/primitives/a-camera.html#example). This allow the customization of camera, allowing adjustment of its properties, such as FOV, zoom, while also allow multiple camera at one scene.
+To defined a custom camera, use the `camera` attribute and add it in the `<a-entity>` tag or use the primitives tag [`<a-camera>`](https://aframe.io/docs/1.5.0/primitives/a-camera.html#example). This allow the customization of camera, allowing adjustment of its properties, such as FOV, zoom, while also allow multiple camera at one scene.
 ```
 <!-- Entity tag -->
 <a-entity camera></a-entity>
@@ -57,8 +57,9 @@ To defined a custom camera, use the `camera` attribute and add it in the `<a-ent
 | `spectator` | Enable or Disable 3rd-Person View | `true` or `false`|
 | `zoom` | Zoom factor of camera | numeric value |
 
+
 > [!NOTE]
-> Any tag / element as children of the camera entity will follow the user perspectives, allowing addition of cursor, specific UI to be declared.
+> Any tag as children of the camera entity will follow the user perspectives, allowing addition of cursor, specific UI to be declared.
 > ```
 > <a-entity camera>
 >   <!-- Any element that require to follow the user perspectives -->
