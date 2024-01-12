@@ -1,4 +1,3 @@
-
 # Interaction Setup
 
 Interaction in A-Frame allow users to interact with A-Frame entity, there are 2 component required to allow interaction:
@@ -10,16 +9,16 @@ Interaction in A-Frame allow users to interact with A-Frame entity, there are 2 
 Event Listening Entity are entity that has an Event Listener to trigger a specific event.
 
 There are several ways to make an Event Listener in an A-Frame entity:
-1. Using JavaScript / jQuery event listener 
-2. Using Event Set Component of A-Frame
-3. Using A-Frame `registerComponent` in JavaScript
+1. Using JavaScript / jQuery add event listener method
+2. Using A-Frame event-set-component
+3. Using A-Frame `registerComponent` method in JavaScript
 
 > [!NOTE]
 > Using **JavaScript / jQuery** and **Event Set Component** can only handle simple interactions, 
 > if a more complex interactions is required use **[`registerComponent`](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/_new#a-frame-registercomponent)**
 
 
-## JavaScript / jQuery Event Listener
+## JavaScript / jQuery Event Listener Method
 
 Using the default `addEventListener` to an A-Frame entity.
 
@@ -76,7 +75,7 @@ Other Attribute for `event-set` component:
 | `_delay` | The time delay to start the event in milliseconds(ms) |
 
 
-## A-Frame `registerComponent`
+## A-Frame `registerComponent` Method
 
 `registerComponent` is used to register a custom component in A-Frame.
 
