@@ -26,20 +26,17 @@ This camera has the following component:
 | `pointerLockEnabled` | Hide the cursor when focusing on the scene | `true` or `false`| 
 | `magicWindowTrackingEnabled` | Enable or Disable gyroscope camera tracking on mobile devices | `true` or `false` |
 
-
-
-
 ## WASD Controls
 `wasd-controls` component enable the camera to perform certain functionality:
-| Property | Description |
-| --- | --- |
-| `acceleration` | How fast the entity accelerates when holding the keys. |
-| `adAxis`       | Axis that the `A` and `D` keys act upon. |
-| `adInverted`   | Whether the axis that the `A` and `D` keys act upon are inverted. |
-| `enabled`      | Whether the WASD controls are enabled. |
-| `fly`          | Whether or not movement is restricted to the entity's initial plane. |
-| `wsAxis`       | Axis that the `W` and `S` keys act upon. |
-| `wsInverted`   | Whether the axis that the W and S keys act upon are inverted. |
+| Property | Description | Parameters |
+| - | - | - |
+| `acceleration` | How fast the entity accelerates when holding the keys. | numeric value |
+| `adAxis`       | Axis that the `A` and `D` keys act upon. | `x`, `y` or `z` axis |
+| `adInverted`   | Whether the axis that the `A` and `D` keys act upon are inverted. | `true` or `false` |
+| `enabled`      | Whether the WASD controls are enabled. | `true` or `false` |
+| `fly`          | Whether or not movement is restricted to the entity's initial plane. | `true` or `false` |
+| `wsAxis`       | Axis that the `W` and `S` keys act upon. | `x`, `y` or `z` axis |
+| `wsInverted`   | Whether the axis that the W and S keys act upon are inverted. | `true` or `false` |
 
 ## Custom Camera
 To defined a custom camera, use the `camera` attribute and add it in the `<a-entity>` or use the primitives tag [`<a-camera>`](https://aframe.io/docs/1.5.0/primitives/a-camera.html#example). This allow the customization of camera, allowing adjustment of its properties, such as FOV, zoom, while also allow multiple camera at one scene.
@@ -52,13 +49,13 @@ To defined a custom camera, use the `camera` attribute and add it in the `<a-ent
 ```
 
 `camera` and `a-camera` has the following property:
-| Property | Description |
-| --- | --- |
-| `active` | Set the current camera as active camera |
-| `far` <br/> `near` | Set the view volume or frustum of the camera. |
-| `fov` | Field of view of camera |
-| `spectator` | Enable or Disable 3rd-Person View |
-| `zoom` | Zoom factor of camera |
+| Property | Description | Parameters |
+| --- | --- | - |
+| `active` | Set the current camera as active camera | `true` or `false` |
+| `far` <br/> `near` | Set the view volume or frustum of the camera. | numeric value |
+| `fov` | Field of view of camera (in degrees) | numeric value |
+| `spectator` | Enable or Disable 3rd-Person View | `true` or `false`|
+| `zoom` | Zoom factor of camera | numeric value |
 
 > [!NOTE]
 > Any tag / element as children of the camera entity will follow the user perspectives, allowing addition of cursor, specific UI to be declared.
