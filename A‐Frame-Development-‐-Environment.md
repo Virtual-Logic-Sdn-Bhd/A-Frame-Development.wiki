@@ -2,7 +2,7 @@
 Rather than a simple plain nothing, its best to make the environment more interesting or suitable to the topic of the A-Frame.
 
 There are several ways to configure the environment:
-- `<a-sky>` primitive
+- `<a-sky>` primitive tag
 - 3D Model
 - A-Frame Environment Component
 
