@@ -2,16 +2,16 @@
 A-Frame allow the use of assets, which allow us to **add a predefined entity's identity to allow repeating uses**.
 
 # Asset Management System
-A-Frame consists of an assets management system, where we can define our assets for preloading and chaching for improved performance.
+A-Frame consists of an assets management system, where we can define our assets for preloading and caching for improved performance.
 
-To define an asset management system, use `a-assets` tag within `a-scene` tag.
+To define an asset management system, use `<a-assets>` tag within the `<a-scene>` tag.
 ```
 <a-scene>
   <a-assets>
   </a-assets>
 </a-scene>
 ```
-Any asset placed within the `a-assets` tag will be preloaded.
+Any asset placed within the `<a-assets>` tag will be preloaded.
 
 > [!IMPORTANT]
 > The A-Frame scene will not be rendered or initialized until the browser fetches all the assets, or the asset system timeout. <br/><br/>
@@ -48,12 +48,11 @@ For example:
 ## Asset Management System's Event
 
 ### Setting Timeout
-`timeout` is a component in the `a-assets` that will define when the scene will start render regarding of whether all assets have loaded.
+`timeout` component is a component in the `a-assets` that will define when the scene will start render regarding of whether all assets have loaded.
 
-|||
-| --- | --- |
+| Component | Description |
+|-|-|
 | `timeout` | delay before the scene start rendering in milliseconds(ms) |
-|||
 
 For example,
 ```
