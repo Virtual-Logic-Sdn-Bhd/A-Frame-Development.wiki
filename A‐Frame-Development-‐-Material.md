@@ -2,7 +2,7 @@
 This wiki is a guide for using material in the A-Frame, allowing entity to have more appearance.
 
 # Material component
-`material` is a component that gives appearance to an entity in A-Frame.
+`material` component is a component that gives appearance to an entity in A-Frame.
 
 There are several ways to configure the material of an entity:
 - Using built-in materials
@@ -32,13 +32,12 @@ To set an images or video as material, use the `src` property in the `material` 
 <!-- Using videos -->
 <a-box material="src:url(my-video.mp4)"></a-box>
 ```
-
 For more information on customizing texture, refer [here](https://aframe.io/docs/1.5.0/components/material.html#textures).
 
 ## Custom Shader
 A custom shader allow materials to have more appearance and effect.
 
-To create a custom shader, use the `AFRAME.registerShader` in JavaScript.
+To create a custom shader, use the `AFRAME.registerShader` handler in JavaScript.
 
 There are two main way to create a custom shader in A-Frame:
 - Using `registerShader` handler
@@ -57,7 +56,6 @@ AFRAME.registerShader('my-shader', {
 });
 ```
 For more methods and property in `registerShader`, refer [here](https://aframe.io/docs/1.5.0/components/material.html#register-a-custom-shader-material).
-
 
 ### Using GLSL
 GLSL is the syntax to write shader. We can write GLSL shaders and apply it into A-Frame entities.
@@ -81,5 +79,3 @@ For detailed implementation, refer [here](https://aframe.io/docs/1.5.0/component
 
 > [!NOTE]
 > If using `registerShader` was not customizable enough (such as `registerShader` does not have `tick` method), we could use `registerComponent` instead. Refer [here](https://aframe.io/docs/1.5.0/components/material.html#using-a-custom-shader-and-component-together) for details.
-
-
