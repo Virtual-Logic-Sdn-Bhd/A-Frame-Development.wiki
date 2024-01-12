@@ -1,33 +1,53 @@
 # Controlling Movement Component
 If there is no configuration on the movement control, the default movement that can be done is via WASD or arrow keyboard keys on desktop. However, HMD and touchscreen devices user can only perform [3DOF](https://en.wikipedia.org/wiki/Six_degrees_of_freedom) movement.
 
-To allow movement for HMD and touchscreen devices, a `movement-controls` component is required in one of the `<a-entity>` tag.
+To allow movement for HMD and touchscreen devices, an extra JS Build is needed for the specific control needed:
+- [keyboard-controls.js](https://github.com/c-frame/aframe-extras/blob/master/src/controls/keyboard-controls.js)
+- [touch-controls.js](https://github.com/c-frame/aframe-extras/blob/master/src/controls/touch-controls.js)
+- [gamepad-controls.js](https://github.com/c-frame/aframe-extras/blob/master/src/controls/gamepad-controls.js)
+- [trackpad-controls.js](https://github.com/c-frame/aframe-extras/blob/master/src/controls/trackpad-controls.js)
+- [checkpoint-controls.js](https://github.com/c-frame/aframe-extras/blob/master/src/controls/checkpoint-controls.js)
+- [nipple-controls.js](https://github.com/c-frame/aframe-extras/blob/master/src/controls/nipple-controls.js)
+
+Then, include a `movement-controls` component is required in one of the `<a-entity>` tag.
+```
+<a-entity id="rig" movement-controls></a-entity>
+```
 
 > [!NOTE]
 > The `<a-entity>` with `movement-controls` component will allow the entity to be controlled by user, therefore it should serve as a player entity just like player gameObject in Unity.
 
 There are various settings in the `movement-controls` component, which can be found in the A-Frame [controls](https://github.com/c-frame/aframe-extras/blob/master/src/controls/README.md) documentation. 
 
-For example, to allow user control movement using keyboard, touch screen and gamepad, we could specify `keyboard, touch, gamepad` in the `movement-control` attribute.
+| Property | Description | Parameters |
+|-|-|-|
+| `enabled` | Enable or Disable `movement-controls` component | `true` or `false` |
+| `controls` | An ordered list of control type | `keyboard`, `touch`, `gamepad`, `checkpoint`, `nipple` |
+| `speed` | Movement speed | numeric value |
+| `fly` | Enable or Disable vertical movement | `true` or `false` |
+| `constrainToNavMesh` | Enable or Disable navigation system | `true` or `false` |
+
+For example, to allow user control movement using keyboard, touch screen and gamepad, we could specify `keyboard, touch, gamepad` properties in the `movement-controls` component.
 ```
-<a-entity id="rig" movement-control="controls: keyboard, touch, gamepad"></a-entity>
+<a-entity id="rig" movement-controls="controls: keyboard, touch, gamepad"></a-entity>
 ```
 > [!TIP]
-> Since user perspective and control are parts of user entity, the camera should included inside the control movement element as a child element, allowing the entity to act as "player" entity. Separating them will cause the camera and the "player" entity act differently.
+> Since user perspective and control are parts of user entity, the camera should be included in the control movement element as a child element, allowing the entity to act as "player" entity. Separating them will cause the camera and the "player" entity act differently.
 > ```
-> <a-entity id="rig" movement-control="controls: keyboard, touch, gamepad">
->       <a-entity camera></a-entity>
+> <a-entity id="rig" movement-controls="controls: keyboard, touch, gamepad">
+>       <a-entity camera></a-entity> 
 > </a-entity>
 > ```
 
 ## Keyboard, Touch, Gamepad and Trackpad Control
-By default, `keyboard, touch, gamepad` controls are automatically included when the `movement-controls` attribute is added.
+By default, `keyboard, touch, gamepad` properties are automatically included in the `movement-controls` component when it is added into an entity.
 
-These are the functionality of each control:
-- `keyboard` : WASD and arrow keyboard keys control
-- `touch` : Touch screen to move forward
-- `gamepad` : Gamepad-based rotation and movement
-- `trackpad` : Trackpad-based movement
+| Control Type | Function |
+|:-:|-|
+| `keyboard` | WASD / arrow keyboard keys control |
+| `touch` | Touch screen to move forward |
+| `gamepad` | Gamepad-based movement and rotation |
+| `trackpad` | Trackpad-based movement |
 
 
 ## Checkpoint and Nipple Control
@@ -35,6 +55,36 @@ These are the functionality of each control:
 
 In A-Frame version 1.5.0, `nipple` control was an external control which utilise the [nipplejs](https://github.com/yoannmoinet/nipplejs) library.
 
-These are the functionality of each control:
-- `checkpoint` : Move to checkpoint (Something similar to Google Maps Street View)
-- `nipple` : Virtual Joystick for rotation and movement on touch devices.
+| Component | Function |
+|:-:|-|
+| `checkpoint` | Moving using checkpoint (Something similar to Google Maps Street View) |
+| `nipple` | Virtual Joystick for rotation and movement on touch devices. |
+
+To customize the `checkpoint` and `nipple` control, use `checkpoint-controls` and `nipple-controls` component instead. 
+```
+<a-entity id="rig" movement-controls="controls: nipple, checkpoint" nipple-controls checkpoint-controls></a-entity>
+```
+
+### `checkpoint-controls`
+| Property | Description | Parameters |
+| - | - | - |
+| `mode` | Define the movement of checkpoint | `teleport`: Instant Teleportation <br/> `animate`: Linear movement from current point to another |
+| `animateSpeed` | The speed of `animate` mode | numeric value |
+
+To determine what entity to be the checkpoint, use the `checkpoint` component
+```
+<a-entity checkpoint></a-entity>
+```
+Therefore, when a `movement-controls` entity click the `checkpoint` entity, the `movement-controls` entity will move to the `checkpoint` entity.
+
+### `nipple-controls`
+| Property | Description | Parameters |
+|-|-|-|
+| `mode` | The configuration of the virtual joystick | `static`, `semi`, `dyanamic` |
+| `rotationSensitivity` | Sensitivity of the rotation | numeric value |
+| `moveJoystickEnabled` | Enable or Disable joystick for movement | `true` or `false` |
+| `lookJoystickEnabled` | Enable or Disable joystick for looking (camera rotation) | `true` or `false` |
+| `sideMargin` | Joystick's x-axis margin | numeric value |
+| `bottomMargin` | Joystick's bottom margin | numeric value |
+| `moveJoystickPosition` | Position of joystick for movement | `left` or `right` |
+| `lookJoystickPosition` | Position of joystick for looking | `left` or `right` |
