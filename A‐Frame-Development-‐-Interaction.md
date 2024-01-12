@@ -1,8 +1,8 @@
 # Interaction Setup
 
 Interaction in A-Frame allow users to interact with A-Frame entity, there are 2 component required to allow interaction:
-- Event Listener Entity
-- Event Starter Entity
+- Event Listening Entity
+- Event Starting Entity
 
 # Event Listening Entity
 
@@ -20,14 +20,14 @@ There are several ways to make an Event Listener in an A-Frame entity:
 
 ## JavaScript / jQuery Event Listener Method
 
-Using the default `addEventListener` to an A-Frame entity.
+Using the default `addEventListener` method to an A-Frame entity.
 
-Suppose the A-Frame contain a `a-box` entity:
+Suppose the A-Frame contain a `<a-box>` entity:
 ```
 <a-box id="my-box" position="0 0 0" color="red"></a-box>
 ```
 
-To add an event listener to the `a-box`:<br/>
+To add an event listener to the `<a-box>` tag:<br/>
 **JavaScript**
 ```
 document.getElementById('my-box').addEventListener('click', function (evt) => {
@@ -55,7 +55,7 @@ To use the event set component, first we need to include the corresponding JS Bu
 <script src="https://unpkg.com/aframe-event-set-component@3.0.3/dist/aframe-event-set-component.min.js"></script>
 ```
 
-Then, specify the event set in the A-Frame entity that require an event listener using `event-set__{EVENT_NAME}` . The `EVENT_NAME` can be a predefined name or a custom name.
+Then, specify the event set in the A-Frame entity that require an event listener using `event-set__{EVENT_NAME}` component . The `EVENT_NAME` can be a predefined name or a custom name.
 
 We could use the predefined event, such as `click`, `mouseenter`, `mouseleave`, etc. to trigger an event:
 ```
@@ -68,16 +68,16 @@ Alternatively, we could also use a custom name and define the event inside the c
 For other event, refer [here](https://www.w3schools.com/jsref/dom_obj_event.asp).
 
 Other Attribute for `event-set` component:
-| Attribute Name | Attribute Property |
-| --- | --- |
-| `_event` | The name for the event |
-| `_target` | The target(s) for the event |
-| `_delay` | The time delay to start the event in milliseconds(ms) |
+| Attribute Name | Attribute Property | Parameters
+| --- | --- | - |
+| `_event` | The name for the event | DOM events name |
+| `_target` | The target(s) for the event | entities' id or class name |
+| `_delay` | The time delay to start the event in milliseconds(ms) | numeric value |
 
 
 ## A-Frame `registerComponent` Method
 
-`registerComponent` is used to register a custom component in A-Frame.
+`registerComponent` method is used to register a custom component in A-Frame.
 
 To create a custom component:
 ```
@@ -102,7 +102,7 @@ AFRAME.registerComponent('my_component',{
     // And many more...
 })
 ```
-There are also multiple methods that control the lifecycle of the component, some of them works similarly to Unity `Start` and `Update` methods. Refer [here](https://aframe.io/docs/1.5.0/core/component.html#definition-lifecycle-handler-methods) for the overview of the methods
+There are also multiple handlers that control the lifecycle of the component, some of them works similarly to Unity `Start` and `Update` methods. Refer [here](https://aframe.io/docs/1.5.0/core/component.html#definition-lifecycle-handler-methods) for the overview of the methods
 
 For example, to create a component that will change color when hovered:
 ```
@@ -134,13 +134,13 @@ Then apply the component to an A-Frame entity:
 ```
 <a-box change-color-on-hover="color: red" color="blue"></a-box>
 ```
-Therefore, when the `a-box` is hovered, its colour will change from blue to red and vice versa.
+Therefore, when the `<a-box>` is hovered, its colour will change from blue to red and vice versa.
 
 For more details on writing a component refer to [Register a Component](https://aframe.io/docs/1.5.0/core/component.html#register-a-component) and [Writing a Component](https://aframe.io/docs/1.5.0/introduction/writing-a-component.html) documentation.
 
-# Event Starter Entity
+# Event Starting Entity
 
-Event Starter Entity is the entity that start an event by interacting with event listener entity. These include:
+Event Starting Entity is the entity that start an event by interacting with event listener entity. These include:
 - pointing devices on desktop
 - HMD Controller
 - Touch Screen on mobile devices
@@ -153,7 +153,7 @@ There are two ways to set an event starter entity in desktop mode:
 - Using `rayOrigin` in `cursor` component
 
 ### Cursor Entity
-Define a `cursor` entity inside the camera (since it require to follow the camera):
+Define a `cursor` component entity inside the camera (since it require to follow the camera):
 ```
 <!-- Entity Tag -->
 <a-entity camera>
@@ -174,10 +174,10 @@ Define the `rayOrigin` property as `mouse` in the `cursor` component:
     <a-entity cursor="rayOrigin: mouse;"></a-entity>
 </a-entity>
 ```
-This would allow both the `cursor` entity and the cursor on desktop to work as an event starting entity.
+This would allow both the `cursor` component entity and the cursor on desktop to work as an event starting entity.
 
 > [!TIP]
-> For better user experience, set the `pointerLockEnabled` as `true` in the `look-controls` component.
+> For better user experience, set the `pointerLockEnabled` property as `true` in the `look-controls` component.
 > ```
 > <a-entity look-controls="pointerLockEnabled: true;"></a-entity>
 > ```
@@ -209,17 +209,17 @@ Then define a raycaster into the entity with `laser-controls` component with `sh
 </a-entity>
 ```
 
-The `laser-controls` are built on top of some of the `controls` component:
+The `laser-controls` component are built on top of some of the `controls` component:
 - [`vive-controls`](https://aframe.io/docs/1.5.0/components/vive-controls.html)
 - [`oculus-touch-controls`](https://aframe.io/docs/1.5.0/components/oculus-touch-controls.html)
 - [`windows-motion-controls`](https://aframe.io/docs/1.5.0/components/windows-motion-controls.html)
 
 There are several properties in the `laser-controls` component:
-| Property | Description |
-| --- | --- |
-| `hand` | Controlled by **left** or **right** controller |
-| `model` | Model for the `laser-controls` entity |
-| `defaultModelColor` | Color for the default controller model |
+| Property | Description | Parameters
+| --- | --- | - |
+| `hand` | Controlled by **left** or **right** controller | `left` or `right` |
+| `model` | Model for the `laser-controls` entity | model name or mixin id |
+| `defaultModelColor` | Color for the default controller model | string, hex-color, rgba color, hsl color |
 
 
 
@@ -235,11 +235,11 @@ Gaze-Based Interaction require a special cursor known as **Fuse-Based Cursor** o
 > [!NOTE]
 > Gaze-Based Interaction can also be applied on desktop and HMD mode. 
 
-To implement a Fuse-Based Cursor, use the `fuse` and `fuseTimeout` property in `cursor` component:
-| Property | Description |
-| --- | --- |
-| `fuse` | Fuse-Based Cursor or Normal Cursor |
-| `fuseTimeout` | Time in milliseconds(ms) to trigger a fuse-based click |
+To implement a Fuse-Based Cursor, use the `fuse` property and `fuseTimeout` property in `cursor` component:
+| Property | Description | Parameters
+| --- | --- | - |
+| `fuse` | Fuse-Based Cursor or Normal Cursor | `true` or `false` |
+| `fuseTimeout` | Time in milliseconds(ms) to trigger a fuse-based click | numeric value |
 ```
 <a-camera>
     <a-entity cursor="fuse: true; fuseTimeout: 1500;"></a-entity>
