@@ -13,11 +13,11 @@ Missing directory can be caused by:
 Try checking the directories and make sure the files are in the correct path.
 
 # Model Format
-A-Frame supports different format of files, as long as the file has a three.js loader. However, as of A-Frame 1.5.0, **gltf / glb 2.0** and **obj and mtl** files are supported by the JS Build.
+A-Frame supports different format of files, as long as the file has a three.js loader. However, as of A-Frame 1.5.0, `gltf / glb 2.0` and `obj and mtl` files are supported by the JS Build.
 
-The file format that was recommended the most is **gltf / glb 2.0**, as it gains adoption as the standard for transmitting 3D models over the Web.
+The file format that was recommended the most is `gltf / glb 2.0`, as it gains adoption as the standard for transmitting 3D models over the Web.
 
-If there is no gltf or gltf 3D model available, try convert it using a converter or exporter, but the quality and originality of the model is not guarenteed.
+If there is no `glb` or `gltf` 3D model available, try convert it using a converter or exporter, but the quality and originality of the model is not guarenteed.
 
 
 
