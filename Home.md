@@ -27,7 +27,7 @@ This wiki is a step-by-step A-Frame development process in a website
     - [JavaScript / jQuery Event Listener Method](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction/_edit#javascript--jquery-event-listener-method)
     - [Event Set Component](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction#event-set-component)
     - [A-Frame registerComponent Method](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction#a-frame-registercomponent-method)
-  - [Event Starter Entity](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction#event-starter-entity)
+  - [Event Starting Entity](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction#event-starting-entity)
     - [Desktop](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction#desktop)
       - [Cursor Entity](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction#cursor-entity)
       - [RayOrigin as Cursor](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction#rayorigin-as-cursor)
