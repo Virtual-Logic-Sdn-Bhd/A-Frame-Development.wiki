@@ -52,12 +52,12 @@ This would define the entity as a navmesh object, which act as a boundary for pl
 There are several software that offers creation of navmesh and 3D Models, there are also places that provides 3D Models and its navmesh.
 These are where we can create / find 3D Models and navmesh:
 
-|<img src="https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/f6aad177cbb64a5fea782ff25a4a77c9a1b13ca4/assets/img/Navmesh-Software.JPG">|
+|<img src="https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/c7c1b76b3d24807d51ef09ae278aca36819d1b33/assets/img/Navmesh-Software.JPG">|
 | :---: |
 |[source by aframe.io](https://aframe.io/docs/1.5.0/introduction/models.html#where-to-find-models)|
 
 Create navmesh by creating a mesh plane, then modify the plane according to the 3D model.
-|<img src="https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/04104f02fd01a18c86f5c0753f90670577b8b18e/assets/img/Navmesh-Software.JPG" width="500">|
+|<img src="https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/c7c1b76b3d24807d51ef09ae278aca36819d1b33/assets/img/Navmesh-Create.JPG" width="500">|
 | :---: |
 |*Left is the 3D Model ; Right is the navmesh*|
 
