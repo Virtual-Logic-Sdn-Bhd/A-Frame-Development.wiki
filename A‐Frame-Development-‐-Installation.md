@@ -19,7 +19,7 @@ Glitch is an online editor for building web and a great place to start developin
 
 To start building an A-Frame, go to [Glitch.com](https://glitch.com/~aframe) and start remix the given code by clicking the
 **Remix your own** button.
-|<img width="600" src="https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/d8371b14c188d0a175788b9dfa503f8aeb1b3245/assets/Home-Glitch.JPG">|
+|<img width="600" src="https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/c7c1b76b3d24807d51ef09ae278aca36819d1b33/assets/img/Home-Glitch.JPG">|
 | :---: |
 |*Glitch Remix Your Own Button*|
 
