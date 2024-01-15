@@ -52,15 +52,14 @@ This would define the entity as a navmesh object, which act as a boundary for pl
 There are several software that offers creation of navmesh and 3D Models, there are also places that provides 3D Models and its navmesh.
 These are where we can create / find 3D Models and navmesh:
 
-|<img src="https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/f6aad177cbb64a5fea782ff25a4a77c9a1b13ca4/assets/Navmesh-Software.JPG">|
+|<img src="https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/f6aad177cbb64a5fea782ff25a4a77c9a1b13ca4/assets/img/Navmesh-Software.JPG">|
 | :---: |
-|[source by three.js](https://threejs.org/docs/#manual/en/introduction/Loading-3D-models)|
+|[source by aframe.io](https://aframe.io/docs/1.5.0/introduction/models.html#where-to-find-models)|
 
 Create navmesh by creating a mesh plane, then modify the plane according to the 3D model.
 |<img src="https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/be0d294e26bb823087b0b3af160675cfbd05d9c8/assets/Navmesh-Create.JPG" width="500">|
 | :---: |
 |*Left is the 3D Model ; Right is the navmesh*|
-
 
 > [!TIP]
 > To create an accurate navmesh, construct it along with the 3D Models, and export the navmesh as individual .glb/.gltf 2.0 file. This is to ensure the navmesh and 3D Model has the same position when imported into A-Frame. You could also adjust the position manually if required. <br/><br/>
