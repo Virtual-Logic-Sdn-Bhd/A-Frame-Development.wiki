@@ -1,7 +1,7 @@
 # A-Frame Installation
 
 There are several ways to start an A-Frame development:
-1. Develop Locally using plain HTML file without installing any folder.
+1. Develop locally using plain HTML file.
 2. Develop from modifying template in [Glitch.com](https://glitch.com/~aframe).
 
 ## Develop Locally
