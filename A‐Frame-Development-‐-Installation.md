@@ -37,4 +37,8 @@ Other than the main A-Frame JS Build, there are also other JS Build that extend 
     - Allow A-Frame entity to affect by collisions, forces, gravity, etc.
 
 > [!NOTE]
-> These extension may vary in A-Frame version, therefore make sure the extension JS Build supports the version of A-Frame JS Build that you are using.
+> These extension may vary in A-Frame version, either the extension are:
+> - Included in the most recent release of A-Frame JS Build and causing script clashing
+> - or, the extension is not compatible with A-Frame JS Build you are using.
+> 
+> therefore make sure the extension JS Build supports the version of A-Frame JS Build that you are using.
