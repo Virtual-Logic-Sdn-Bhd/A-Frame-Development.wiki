@@ -41,7 +41,7 @@ This way the development of A-Frame can be done separately from the main page th
 
 # Entity
 
-Any object inside the `<a-scene>` tag are considered as A-Frame entity or known as `<a-entity>`. Every entity is **an object that can have attributes that allow the object to behave accordingly**. E.g.
+Any object inside the `<a-scene>` tag are considered as A-Frame entity or known as `<a-entity>`. Every entity is **an object that can have component that allow the object to behave accordingly**. E.g.
 ```
 <a-scene>
     <a-entity camera position="0 1.6 0"></a-entity>
@@ -49,7 +49,11 @@ Any object inside the `<a-scene>` tag are considered as A-Frame entity or known 
 ```
 This `<a-entity>` would act as a camera and have default vector 3D position of (0, 1.6, 0).
 
-Other than the basic `<a-entity>`, there are also various primitives tag, these tag are **predefined tag** that act according to its name. 
+Other than the basic `<a-entity>`, there are also various primitives tag, these tag are **predefined tag** that act according to its name. E.g. instead of using `camera` component, we could use `<a-camera>` instead 
+```
+<a-camera position="0 1.6 0"><a-camera>
+```
+This would work essentially the same as the A-Frame entity above.
 
 The primitives will be introduced in other development chapters.
 
