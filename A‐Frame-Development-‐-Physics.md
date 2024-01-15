@@ -57,7 +57,7 @@ These are where we can create / find 3D Models and navmesh:
 |[source by aframe.io](https://aframe.io/docs/1.5.0/introduction/models.html#where-to-find-models)|
 
 Create navmesh by creating a mesh plane, then modify the plane according to the 3D model.
-|<img src="https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/04104f02fd01a18c86f5c0753f90670577b8b18e/assets/Navmesh-Software.JPG" width="500">|
+|<img src="https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/04104f02fd01a18c86f5c0753f90670577b8b18e/assets/img/Navmesh-Software.JPG" width="500">|
 | :---: |
 |*Left is the 3D Model ; Right is the navmesh*|
 
