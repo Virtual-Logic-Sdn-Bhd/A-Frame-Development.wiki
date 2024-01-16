@@ -8,10 +8,12 @@
 
 This camera has the following component:
 1. [`looks-controls`](https://aframe.io/docs/1.5.0/components/look-controls.html)
+    - Control the rotation of the camera
     - Desktop : Rotation using mouse click-drag
     - HMD : Rotation using HMD rotation
     - Touchscreen : Rotation using touch-drag or gyroscope tracking
 2. [`wasd-controls`](https://aframe.io/docs/1.5.0/components/wasd-controls.html)
+    - Control the movement of the camera
     - Desktop : Movement using WASD / arrow keyboard keys
     - HMD : No default control
     - Touchscreen : No default control
