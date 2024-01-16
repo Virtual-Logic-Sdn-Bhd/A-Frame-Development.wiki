@@ -75,7 +75,7 @@ The component also allow custom environment by adjusting the properties of the `
 
 > [!NOTE]
 > - Using the A-Frame Environment Component will increase a small amount of computing time and file size.
-> - The only property in the `environment` component that will affect the performance is `dressingAmount`, therefore its best to keep it as low as possible.
+> - The only property in the `environment` component that will affect the performance is `dressingAmount` property, therefore its best to keep it as low as possible.
 > - For detail in performance issue, refer [here](https://github.com/supermedium/aframe-environment-component?tab=readme-ov-file#performance).
 
 # Lighting
