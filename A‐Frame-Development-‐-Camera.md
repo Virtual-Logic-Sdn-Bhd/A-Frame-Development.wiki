@@ -41,7 +41,7 @@ This camera has the following component:
 | `wsInverted`   | Whether the axis that the W and S keys act upon are inverted. | `true` or `false` |
 
 ## Custom Camera
-To defined a custom camera, use the `camera` attribute and add it in the `<a-entity>` tag or use the primitives tag [`<a-camera>`](https://aframe.io/docs/1.5.0/primitives/a-camera.html#example). This allow the customization of camera, allowing adjustment of its properties, such as FOV, zoom, while also allow multiple camera at one scene.
+To defined a custom camera, use the `camera` component and add it in the `<a-entity>` tag or use the primitives tag [`<a-camera>`](https://aframe.io/docs/1.5.0/primitives/a-camera.html#example). This allow the customization of camera, allowing adjustment of its properties, such as FOV, zoom, while also allow multiple camera at one scene.
 ```
 <!-- Entity tag -->
 <a-entity camera></a-entity>
