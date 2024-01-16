@@ -8,7 +8,7 @@
 
 This camera has the following component:
 1. [`looks-controls`](https://aframe.io/docs/1.5.0/components/look-controls.html)
-    - Desktop : Rotation using mouse movement
+    - Desktop : Rotation using mouse click-drag
     - HMD : Rotation using HMD rotation
     - Touchscreen : Rotation using touch-drag or gyroscope tracking
 2. [`wasd-controls`](https://aframe.io/docs/1.5.0/components/wasd-controls.html)
