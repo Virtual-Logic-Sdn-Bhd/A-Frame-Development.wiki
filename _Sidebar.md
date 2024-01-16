@@ -1,3 +1,4 @@
+### Sidebar
 - [Table of Content](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki)
 
 - [Before Reading Clarification](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/Before-Reading-Clarification)
@@ -45,6 +46,14 @@
     - [Properties of light Componenet](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Environment#properties-of-light-componenet)
     - [Type of Light](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Environment#type-of-light)
     - [Casting Shadow](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Environment#casting-shadow)
+
+- [A-Frame Development - 3D Model](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-3D-Model)
+  - [Importing 3D Model](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-3D-Model#importing-3d-model)
+    - [`glTF 2.0. file`](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-3D-Model#gltf-20-file)
+      - [Events](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-3D-Model#events)
+    - [`.obj file` and `.mtl file`](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-3D-Model#obj-file-and-mtl-file)
+    - [Other File Format](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-3D-Model#other-file-format)
+  - [Important Note](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-3D-Model#important-note)
 
 - [A-Frame Development - Material](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Material)
   - [Material Component](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Material#material-component)
