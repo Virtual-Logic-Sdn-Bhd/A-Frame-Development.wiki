@@ -59,7 +59,7 @@ The `.obj file` does not have `animation-mixer` component.
 ## Other file format
 As of A-Frame 1.5.0, other 3D model file format such as `.json`, `.fbx`, `.dae`(COLLADA), `.ply` file format is not supported directly, they can be loaded into A-Frame by using a JS Build extension or convert the file format to `glTF 2.0.`.
 
-## Important Note
+# Important Note
 
 - Whether to use a `.obj file` or a `glTF 2.0. file`, consider whether the 3D model require animation. If the 3D model have animation, use `.glTF 2.0. file`, otherwise `.obj file` can be considered but not recommended.
  
