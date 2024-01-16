@@ -9,7 +9,7 @@ There are several ways to configure the environment:
 ## `<a-sky>` primitive
 [`<a-sky>`](https://aframe.io/docs/1.5.0/primitives/a-sky.html) is a primitive tag in A-Frame that consists of a large sphere with a color or texture mapped inside.
 
-There are different ways to use `a-sky`:
+There are different ways to use `<a-sky>` tag:
 
 **Using equirectangular image / video as background**
 Using a equirectangular image / video (or a 360-degree image / video) to wrap the sphere, allowing the sphere to present a virtual environment.
@@ -29,7 +29,7 @@ Using plain color to wrap the sphere to coat the environment in a single color.
 </a-scene>
 ```
 > [!NOTE]
-> It is possible to use a gradient color as `<a-sky>` by using `AFRAME.registerShader` to create a custom shader. See [this forum](https://stackoverflow.com/questions/40454143/gradient-sky-in-a-frame) for guide.
+> It is possible to use a gradient color in `<a-sky>` tag by using `AFRAME.registerShader` to create a custom shader. See [this forum](https://stackoverflow.com/questions/40454143/gradient-sky-in-a-frame) for guide.
 
 ## 3D Model
 Using 3D Model as background allow the scene has dynamic geometry environment.
