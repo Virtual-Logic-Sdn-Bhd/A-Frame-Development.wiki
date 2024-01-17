@@ -33,9 +33,9 @@ There are various settings in the `movement-controls` component, which can be fo
 | `fly` | Enable or Disable vertical movement | `true` or `false` |
 | `constrainToNavMesh` | Enable or Disable navigation system | `true` or `false` |
 
-For example, to allow user control movement using keyboard, touch screen and gamepad, we could specify `keyboard, touch, gamepad` properties in the `movement-controls` component.
+For example, to allow user control movement using keyboard and touch screen, we could specify `keyboard, touch` parameters in the `movement-controls` component.
 ```
-<a-entity id="rig" movement-controls="controls: keyboard, touch, gamepad"></a-entity>
+<a-entity id="rig" movement-controls="controls: keyboard, touch;"></a-entity>
 ```
 > [!TIP]
 > Since user perspective and control are parts of user entity, the camera should be included in the control movement element as a child element, allowing the entity to act as "player" entity. Separating them will cause the camera and the "player" entity act differently.
