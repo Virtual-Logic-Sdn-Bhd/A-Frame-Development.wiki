@@ -101,3 +101,27 @@ Therefore, when a `movement-controls` entity click the `checkpoint` entity, the 
 | `bottomMargin` | Joystick's bottom margin | numeric value |
 | `moveJoystickPosition` | Position of joystick for movement | `left` or `right` |
 | `lookJoystickPosition` | Position of joystick for looking | `left` or `right` |
+
+# Customizing `movement-controls` component
+
+`movement-controls` component also allow user to customize the movement using `registerComponent` method in JavaScript.
+
+| Method | Description | Expected Return Value |
+|-|-|-|
+| `isVelocityActive()` | Whether current entity is moving, this method was required | `true` or `false` |
+| `getVelocityDelta(deltaMS)` | Get the velocity of current entity in vector form | `THREE.Vector3` |
+| `getPositionDelta(deltaMS)` | Get the position of current entity  in vector form| `THREE.Vector3` |
+
+For example,
+```
+AFRAME.registerComponent('my-controls', {
+  
+  isVelocityActive: function() {
+      return currentVelocity > 0.25;
+  }, 
+   
+  getPositionDelta: function() {
+      return new THREE.Vector3(1, 0, 0);
+  }
+});
+```
