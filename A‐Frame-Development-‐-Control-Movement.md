@@ -33,7 +33,7 @@ There are various settings in the `movement-controls` component, which can be fo
 | `fly` | Enable or Disable vertical movement | `true` or `false` |
 | `constrainToNavMesh` | Enable or Disable navigation system | `true` or `false` |
 
-For example, to allow user control movement using keyboard and touch screen, we could specify `keyboard, touch` parameters in the `movement-controls` component.
+For example, to allow user control movement using keyboard and touch screen, we could specify `keyboard, touch` parameters in the `controls` property of `movement-controls` component.
 ```
 <a-entity id="rig" movement-controls="controls: keyboard, touch;"></a-entity>
 ```
