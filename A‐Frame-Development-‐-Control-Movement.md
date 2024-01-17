@@ -12,6 +12,7 @@ To allow movement for HMD and touchscreen devices, an extra JS Build is needed f
 Or just include the [aframe-extras](https://github.com/c-frame/aframe-extras) in the HTML file.
 ```
 <script src="https://cdn.jsdelivr.net/gh/c-frame/aframe-extras@7.2.0/dist/aframe-extras.min.js"></script>
+<!-- This version would only work for A-Frame 1.5.0 -->
 ```
 
 Then, include a `movement-controls` component is required in one of the `<a-entity>` tag.
