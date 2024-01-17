@@ -28,7 +28,7 @@ There are various settings in the `movement-controls` component, which can be fo
 | Property | Description | Parameters |
 |-|-|-|
 | `enabled` | Enable or Disable `movement-controls` component | `true` or `false` |
-| `controls` | An ordered list of control type | `keyboard`, `touch`, `gamepad`, `checkpoint`, `nipple` |
+| `controls` | An ordered list of control type | `keyboard`, `touch`, `gamepad`, `trackpad`, `checkpoint`, `nipple` |
 | `speed` | Movement speed | numeric value |
 | `fly` | Enable or Disable vertical movement | `true` or `false` |
 | `constrainToNavMesh` | Enable or Disable navigation system | `true` or `false` |
@@ -46,18 +46,22 @@ For example, to allow user control movement using keyboard, touch screen and gam
 > ```
 
 ## Keyboard, Touch, Gamepad and Trackpad Control
-By default, `keyboard, touch, gamepad` properties are automatically included in the `movement-controls` component when it is added into an entity.
+By default, `keyboard, touch, gamepad` controls are automatically included in the `movement-controls` component when it is added into an entity.
 
 | Control Type | Function |
 |:-:|-|
 | `keyboard` | WASD / arrow keyboard keys control |
 | `touch` | Touch screen to move forward |
 | `gamepad` | Gamepad-based movement and rotation |
+
+The only exception is the `trackpad` property.
+|||
+|-|-|
 | `trackpad` | Trackpad-based movement |
 
 
 ## Checkpoint and Nipple Control
-`checkpoint` control is an in-built control that was not included by default with `movement-controls`.
+`checkpoint` control is an in-built control that was not included by default with `movement-controls` component.
 
 In A-Frame version 1.5.0, `nipple` control was an external control which utilise the [nipplejs](https://github.com/yoannmoinet/nipplejs) library.
 
