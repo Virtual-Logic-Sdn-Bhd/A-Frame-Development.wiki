@@ -53,11 +53,14 @@ By default, `keyboard, touch, gamepad` controls are automatically included in th
 | `keyboard` | WASD / arrow keyboard keys control |
 | `touch` | Touch screen to move forward |
 | `gamepad` | Gamepad-based movement and rotation |
-
-The only exception is the `trackpad` property.
-|||
-|-|-|
 | `trackpad` | Trackpad-based movement |
+
+These control have their own component which allow user to customize their property.
+```
+<a-entity id="rig" movement-controls="controls: keyboard, touch;" touch-controls="enabled: true;"></a-entity>
+```
+
+Unfortunately, the properties for each control component is not documented (as of this documentation). The only option is to inspect other developer examples or inspect the JS Build itself. Refer [here](#controlling-movement-component) for full list.
 
 
 ## Checkpoint and Nipple Control
