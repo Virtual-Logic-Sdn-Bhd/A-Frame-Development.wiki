@@ -145,10 +145,10 @@ Event Starting Entity is the entity that start an event by interacting with even
 - HMD Controller
 - Touch Screen on mobile devices
 
-The configuration for the event starter entity for each devices are different.
+The configuration for the event starting entity for each devices are different.
 
 ## Desktop 
-There are two ways to set an event starter entity in desktop mode:
+There are two ways to set an event starting entity in desktop mode:
 - Using a cursor entity
 - Using `rayOrigin` in `cursor` component
 
@@ -184,7 +184,7 @@ This would allow both the `cursor` component entity and the cursor on desktop to
 > This allow user to move the view using mouse movement instead of click and drag the mouse, it's like playing FPS game.
 
 ## Head Mounted Devices 
-There are two ways to set an event starter entity in HMD mode:
+There are two ways to set an event starting entity in HMD mode:
 - Using a cursor entity
 - Using `laser-controls` component
 
