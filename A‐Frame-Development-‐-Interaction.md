@@ -201,11 +201,11 @@ To define a `laser-controls` entity, place the entity with `laser-controls` comp
       <a-entity laser-controls="hand: left"></a-entity>
 </a-entity>
 ```
-Then define a raycaster into the entity with `laser-controls` component with `showLine` property as `true`
+Then define a `raycaster` component into the entity with `laser-controls` component with `showLine` property as `true`
 ```
 <a-entity id="rig" movement-control="controls: keyboard, touch, gamepad">
       <a-entity camera></a-entity>
-      <a-entity laser-controls="hand: left" raycaster></a-entity>
+      <a-entity laser-controls="hand: left" raycaster="showLine: true;"></a-entity>
 </a-entity>
 ```
 
