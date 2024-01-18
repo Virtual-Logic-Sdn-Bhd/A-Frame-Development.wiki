@@ -192,7 +192,7 @@ There are two ways to set an event starting entity in HMD mode:
 Same as using [cursor entity at desktop mode](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Interaction/_edit#cursor-entity), just instead of left click, it uses HMD controller trigger button.
 
 ### `laser-controls` Component
-[`laser-controls`] component provides tracked controls with a laser or ray cursor to allow interactions using HMD controllers.
+[`laser-controls`](https://aframe.io/docs/1.5.0/components/laser-controls.html) component provides tracked controls with a laser or ray cursor to allow interactions using HMD controllers.
 
 To define a `laser-controls` entity, place the entity with `laser-controls` component inside the [player entity](https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/wiki/A%E2%80%90Frame-Development-%E2%80%90-Control-Movement#controlling-movement-setup) (since the laser control follow the camera):
 ```
