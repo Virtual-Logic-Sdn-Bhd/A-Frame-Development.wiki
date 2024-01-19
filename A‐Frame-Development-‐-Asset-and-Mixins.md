@@ -83,9 +83,10 @@ To define a mixin, define a `a-mixin` in the asset management system.
   <a-mixin id="cube" geometry="primitive: box"></a-mixin>
 </a-assets>
 ```
-Then define the `#id` into the entities that needed.
+Then define the `#id` in the `mixin` component in the entities.
 ```
 <a-entity mixin="red cube" ></a-entity>
+<a-box mixin="red" ></a-box>
 ```
 
 > [!NOTE]
