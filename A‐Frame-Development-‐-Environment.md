@@ -11,7 +11,7 @@ There are several ways to configure the environment:
 
 There are different ways to use `<a-sky>` tag:
 
-**Using equirectangular image / video as background**
+**Using equirectangular image / video as background**<br/>
 Using a equirectangular image / video (or a 360-degree image / video) to wrap the sphere, allowing the sphere to present a virtual environment.
 ```
 <a-scene>
@@ -21,7 +21,7 @@ Using a equirectangular image / video (or a 360-degree image / video) to wrap th
 > [!NOTE]
 > For video, it is recommended to use [`<a-videosphere>`](https://aframe.io/docs/1.5.0/primitives/a-videosphere.html) primitive tag instead as it attributes that allow customization of the video source.
 
-**Using plain color as background**
+**Using plain color as background** <br/>
 Using plain color to wrap the sphere to coat the environment in a single color.
 ```
 <a-scene>
