@@ -57,7 +57,7 @@ Alternatively, use the `<a-obj-model>` primitives tag.
 The `.obj file` does not have `animation-mixer` component.
 
 ## Other File Format
-As of A-Frame 1.5.0, other 3D model file format such as `.json`, `.fbx`, `.dae`(COLLADA), `.ply` file format is not supported directly, they can be loaded into A-Frame by using a JS Build extension or convert the file format to `glTF 2.0.`.
+As of A-Frame 1.5.0, other 3D model file format such as `.json`, `.fbx`, `.dae`(COLLADA), `.ply` file format is not supported directly, they can be loaded into A-Frame by using the [A-Frame extras JS Build](https://github.com/c-frame/aframe-extras/tree/master/src/loaders) or convert the file format to `glTF 2.0.`.
 
 # Important Note
 
