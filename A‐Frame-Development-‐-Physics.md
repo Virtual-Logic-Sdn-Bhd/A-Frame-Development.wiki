@@ -20,6 +20,29 @@ E.g. We can implement physics properties to the scene by adding `physics` compon
 > [!IMPORTANT]
 > Using `aframe-physics-system` will cause performance overhead, as calculating physics in web browser is not as effective as using Unity.
 
+## Component
+### `dynamic-body` and `static-body`
+
+`dynamic-body` and `static-body` component are the components that define the body type of an entity to be a dynamic type or static type.
+
+| Components | Description |
+|-|-|
+| `dynamic-body` | A free moving entity that have mass, collision, bounce, momentum and affected by gravity. |
+| `static-body`  | A fixed-position or animated entity that unaffected by collision and gravity |
+
+Each of the component have properties that can allow customization on the physics properties. Refer [here](https://github.com/n5ro/aframe-physics-system?tab=readme-ov-file#dynamic-body-and-static-body) for the full list.
+
+### `shape`
+`shape` component define the shape collider of an entity.
+
+To define the shape of an entity, use the `shape` property in the `shape__<name>` component (The <name> could be any string).
+```
+<a-entity gltf-model="url(my-model.gltf)" body="type: dynamic" shape__main="shape: box"></a-entity>
+```
+
+There are also other property in the `shape` component to customize the shape. Refer [here](https://github.com/n5ro/aframe-physics-system?tab=readme-ov-file#shape) for the full list.
+
+
 # Using Navigation Mesh
 Using **navigation mesh** or **navmesh** allow entity to have a abstract data structure that limit moving spaces of other entity, i.e. a collider.
 
