@@ -85,7 +85,7 @@ These are where we can create / find 3D Models and navmesh:
 Create navmesh by creating a mesh plane, then modify the plane according to the 3D model.
 |<img src="https://github.com/Virtual-Logic-Sdn-Bhd/A-Frame-Development/blob/c7c1b76b3d24807d51ef09ae278aca36819d1b33/assets/img/Navmesh-Create.JPG" width="500">|
 | :---: |
-|*Left is the 3D Model ; Right is the navmesh*|
+|*Left is the 3D Model ; Right is the navmesh* in Blender|
 
 > [!TIP]
 > To create an accurate navmesh, construct it along with the 3D Models, and export the navmesh as individual .glb/.gltf 2.0 file. This is to ensure the navmesh and 3D Model has the same position when imported into A-Frame. You could also adjust the position manually if required. <br/><br/>
