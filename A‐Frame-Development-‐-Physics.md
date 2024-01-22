@@ -40,6 +40,9 @@ To define the shape of an entity, use the `shape` property in the `shape__<name>
 <a-entity gltf-model="url(my-model.gltf)" body="type: dynamic" shape__main="shape: box"></a-entity>
 ```
 
+> [!NOTE]
+> An entity can have multiple `shape` component, as long as the <name> of the shape component is different.
+
 There are also other property in the `shape` component to customize the shape. Refer [here](https://github.com/n5ro/aframe-physics-system?tab=readme-ov-file#shape) for the full list.
 
 
