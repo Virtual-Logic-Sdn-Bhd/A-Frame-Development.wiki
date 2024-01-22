@@ -47,7 +47,7 @@ There are also other property in the `shape` component to customize the shape. R
 
 
 # Using Navigation Mesh
-Using **navigation mesh** or **navmesh** allow entity to have a abstract data structure that limit moving spaces of other entity, i.e. a collider.
+Using **navigation mesh** or **navmesh** allow entity to have an abstract data structure that limit moving spaces of other entity, i.e. a collider.
 
 Navmesh is an effective approach for defining collision between entities and 3D Model or  limiting A-Frame world spaces.
 
