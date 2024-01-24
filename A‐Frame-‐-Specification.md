@@ -1,4 +1,6 @@
 These are the recommended specification to run A-Frame 1.5.0 in a webpage.
+> [!NOTE]
+> These are only recommended specifications, it may vary through different version of A-Frame and different devices.
 
 ## Platform Specifications
 A-Frame supports variety of platform including:
@@ -48,5 +50,3 @@ For flat / plain 3D only, A-Frame supports all modern browsers, specifically bro
 - Edge
 - Internet Explorer 11
 
-> [!NOTE]
-> These are only recommended specifications, it may vary through different version of A-Frame and different devices.
