@@ -108,7 +108,7 @@ For example, to create a component that will change color when hovered:
 ```
 AFRAME.registerComponent('change-color-on-hover',{
     schema: {
-        color: {default: '#FFF'},
+        color: {default: '#000'},
         size: {type: 'int', default: 1}
     }
 
