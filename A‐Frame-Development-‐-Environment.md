@@ -56,7 +56,7 @@ To install the JS Build, include the script in the HTML:
 <script src="https://unpkg.com/aframe-environment-component@1.3.3/dist/aframe-environment-component.min.js"></script>
 
 ```
-Then, define an `<a-entity>` tag with the environment component, the component could also be include in the `<a-scene>` tag to reduce code complexity:
+Then, define an `<a-entity>` tag with the `environment` component, the component could also be include in the `<a-scene>` tag to reduce code complexity:
 ```
 <a-entity environment></a-entity>
 ```
@@ -110,7 +110,7 @@ To specify a light source, use the [`light`](https://aframe.io/docs/1.5.0/compon
 | `color` | The color of light |
 | `intensity` | The strength of light |
 
-By default, the light will have `type: directional`, `color: #FFF` and `intensity: 1.0`.
+By default, the `light` component will have `type: directional`, `color: #FFF` and `intensity: 1.0`.
 
 ## Type of Light
 As of A-Frame 1.5.0, there are 6 type of light
@@ -136,7 +136,7 @@ To allow a light source to cast shadow on entities, there are certain condition 
   <a-entity light="type: directional; castShadow: true; intensity: 0.4;" position="-5 3 1.5"></a-entity>
 </a-scene
 ```
-2. **Add the shadow component** to entity that require to cast or receive shadow. <br/>
+2. **Add the `shadow` component** to entity that require to cast or receive shadow. <br/>
 `cast` : Allow entity to cast shadow to surrounding <br/>
 `receive` : Allow entity to receive shadow casted by surrounding object
 ```
